@@ -16,7 +16,6 @@
     "pypi_release": "{{ cookiecutter.python_bindings }}",
     "codecovio": "{{ cookiecutter.github_actions_ci }}",
     "_extensions": [
-        "local_extensions.PrecommitExtension",
         "local_extensions.ShortcutExtension",
         "local_extensions.CurrentDateExtension"
     ],

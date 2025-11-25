@@ -14,25 +14,6 @@ class CurrentDateExtension(Extension):
             "current_year": datetime.datetime.utcnow().year
         })
 
-#
-# Check whether we have pre-commit or not and make the result available
-# as a template variable 'have_precommit'
-#
-
-try:
-    import pre_commit
-    have_precommit = True
-except ImportError:
-    have_precommit = False
-
-
-class PrecommitExtension(Extension):
-    def __init__(self, environment):
-        super().__init__(environment)
-
-        environment.globals.update({
-            "have_precommit": have_precommit
-        })
 
 #
 # Define several convenience functions and register them as Jinja2 filters.
